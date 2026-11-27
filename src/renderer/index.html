@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: file:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <title>Мое_новеллы</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <strong>Мое_новеллы</strong>
+    <select id="projects" title="Мои новеллы"></select>
+    <button class="btn" id="p-new">Новая</button>
+    <button class="btn" id="p-rename">Переименовать</button>
+    <button class="btn" id="p-delete">Удалить</button>
+    <button class="btn" id="p-import">Открыть файл</button>
+    <button class="btn" id="p-export">Сохранить в файл</button>
+    <span class="grow"></span>
+    <span id="save-state"></span>
+    <button class="btn" id="account">Войти</button>
+    <button class="btn" id="help">Помощь</button>
+    <button class="btn primary" id="play">▶ Запустить игру</button>
+  </header>
+  <div id="update-bar" hidden><span id="update-text"></span><button class="btn" id="update-install" hidden>Перезапустить и обновить</button></div>
+  <main>
+    <aside id="left">
+      <h3>Сцены</h3>
+      <ol id="scenes"></ol>
+      <div class="row">
+        <button class="btn" id="s-add">+ Сцена</button>
+        <button class="btn" id="s-copy">Копия</button>
+        <button class="btn" id="s-up" title="Выше">↑</button>
+        <button class="btn" id="s-down" title="Ниже">↓</button>
+        <button class="btn" id="s-del" title="Удалить сцену">✕</button>
+      </div>
+    </aside>
+    <section id="center">
+      <div id="preview"></div>
+      <div class="row">
+        <button class="btn" id="replay">↻ Показать анимацию</button>
+        <button class="btn" id="play-here">▶ Тест с этой сцены</button>
+        <span class="hint">Персонажей можно перетаскивать мышью.</span>
+      </div>
+      <h3>Картинки</h3>
+      <div class="row">
+        <button class="btn" id="add-char-img">+ Персонаж из файла</button>
+        <button class="btn" id="add-bg-img">+ Фон из файла</button>
+      </div>
+      <div id="library"></div>
+    </section>
+    <aside id="right"></aside>
+  </main>
+  <footer><span id="version"></span><button class="link" id="check-update">Проверить обновления</button></footer>
+  <dialog id="dialog"></dialog>
+  <script src="model.js"></script>
+  <script src="player.js"></script>
+  <script src="editor.js"></script>
+</body>
+</html>

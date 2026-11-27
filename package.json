@@ -1,0 +1,51 @@
+{
+  "name": "moe-novelly",
+  "productName": "Moe_novelly",
+  "version": "1.0.0",
+  "description": "Мое_новеллы — конструктор визуальных новелл",
+  "author": "Drakkkkon",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "dist": "electron-builder --win --x64 --publish never"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Drakkkkon/Moe_novelly.git"
+  },
+  "build": {
+    "appId": "kz.drakkkkon.moenovelly",
+    "productName": "Moe_novelly",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "shortcutName": "Мое_новеллы",
+      "artifactName": "Moe_novelly_Setup_${version}.${ext}"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Drakkkkon",
+        "repo": "Moe_novelly"
+      }
+    ]
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  }
+}
