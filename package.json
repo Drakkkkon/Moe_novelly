@@ -1,7 +1,7 @@
 {
   "name": "moe-novelly",
   "productName": "Moe_novelly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Мое_новеллы — конструктор визуальных новелл",
   "author": "Drakkkkon",
   "main": "src/main.js",
@@ -45,7 +45,7 @@
     "electron-updater": "^6.8.11"
   },
   "devDependencies": {
-    "electron": "^45.5.0",
+    "electron": "^45.7.0",
     "electron-builder": "^26.18.0"
   }
 }
