@@ -1,7 +1,7 @@
 {
   "name": "moe-novelly",
   "productName": "Moe_novelly",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Мое_новеллы — конструктор визуальных новелл",
   "author": "Drakkkkon",
   "main": "src/main.js",
